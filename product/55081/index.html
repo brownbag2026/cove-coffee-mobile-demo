@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko" data-mode="public">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>코브 커피 · 비금전 시연</title>
+    <link rel="stylesheet" href="/cove-coffee-mobile-demo/assets/design.css" />
+    <script src="/cove-coffee-mobile-demo/assets/store.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="notice">공개 시연 · 합성 상품 · 결제 및 출고 없음</div>
+      <div class="bar">
+        <div class="tools">
+          <button id="menu" aria-label="메뉴 열기" aria-expanded="false">
+            <i class="ph menu"></i></button
+          ><button id="search" aria-label="상품 검색">
+            <i class="ph search"></i>
+          </button>
+        </div>
+        <a class="brand" href="/cove-coffee-mobile-demo/"
+          ><img
+            src="/cove-coffee-mobile-demo/assets/logo.png"
+            alt="코브 홈"
+            width="133"
+            height="20"
+        /></a>
+        <div class="tools end">
+          <a class="bag" href="/cove-coffee-mobile-demo/cart" aria-label="장바구니"
+            ><i class="ph bag"></i><span id="count" hidden></span></a
+          ><span id="account"><i class="ph user" aria-hidden="true"></i></span>
+        </div>
+      </div>
+      <nav id="drawer" hidden aria-label="전체 메뉴">
+        <div class="drawer-top">
+          <a href="/cove-coffee-mobile-demo/">코브 홈</a
+          ><button id="closemenu" aria-label="메뉴 닫기">×</button>
+        </div>
+        <details>
+          <summary>BRAND</summary>
+          <div>코브 커피</div>
+        </details>
+        <details open>
+          <summary>SHOP</summary>
+          <div>
+            <a href="/cove-coffee-mobile-demo/beans">원두</a
+            ><a href="/cove-coffee-mobile-demo/beans?category=블렌드">블렌드</a
+            ><a href="/cove-coffee-mobile-demo/beans?category=싱글">싱글</a
+            ><a href="/cove-coffee-mobile-demo/beans?category=디카페인">디카페인</a>
+          </div>
+        </details>
+        <details>
+          <summary>COMMUNITY</summary>
+          <div>공지 · 리뷰 · 자주 찾는 질문 <small>공식몰 전용</small></div>
+        </details>
+        <details>
+          <summary>EVENT</summary>
+          <div>프로모션 · 멤버십 혜택 <small>공식몰 전용</small></div>
+        </details>
+        <a href="/cove-coffee-mobile-demo/cart" class="drawer-foot">장바구니</a>
+      </nav>
+      <form id="searchbox" hidden role="search">
+        <label
+          >원두 검색
+          <input id="query" type="search" placeholder="상품명 또는 맛" /></label
+        ><button>검색</button>
+      </form>
+    </header>
+    <main id="main" aria-live="polite"></main>
+    <p id="feedback" role="status" hidden></p>
+    <footer>
+      <a href="/cove-coffee-mobile-demo/"
+        ><img src="/cove-coffee-mobile-demo/assets/logo.png" alt="코브 홈" width="100" /></a
+      ><span>비금전 시험 · 결제 및 출고 없음</span>
+    <a href="/cove-coffee-mobile-demo/compare/">시안 비교</a></footer>
+  </body>
+</html>
